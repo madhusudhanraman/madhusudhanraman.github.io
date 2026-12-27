@@ -12,12 +12,6 @@ author_profile: true
 On various aspects of theoretical and mathematical physics.
 </p>
 
-#### [Philosophy](/philosophy/)
-<p class="notes-collection-description">
-Mostly on the philosophy of science.
-</p>
-
-
 #### [Books](/books/)
 <p class="notes-collection-description">
 Some books I've read recently.
