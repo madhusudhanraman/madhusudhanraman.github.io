@@ -2,11 +2,5 @@
 main:
   - title: "Notes"
     url:   /notes/
-  - title: "Papers"
-    url:   /papers/
-  - title: "Teaching"
-    url:   /teaching/
-  - title: "Students"
-    url:   /students/
   - title: "Contact"
     url:   /contact/

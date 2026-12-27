@@ -38,7 +38,13 @@
       {% if author.links %}
         {% for link in author.links %}
           {% if link.label and link.url %}
-            <li><a href="{{ link.url }}" rel="nofollow noopener noreferrer me"{% if link.url contains 'http' %} itemprop="sameAs"{% endif %}><i class="{{ link.icon | default: 'fas fa-link' }}" aria-hidden="true"></i><span class="label">{{ link.label }}</span></a></li>
+            {% assign first_character = link.url | slice: 0 %}
+            {% assign first_two_characters = link.url | slice: 0, 2 %}
+            <li>
+              <a {% if first_character == '/' and first_two_characters != '//' %}href="{{ link.url | relative_url }}"{% else %}href="{{ link.url }}" rel="nofollow noopener noreferrer me"{% if link.url contains 'http' %} itemprop="sameAs"{% endif %}{% endif %}>
+                <i class="{{ link.icon | default: 'fas fa-link' }}" aria-hidden="true"></i><span class="label">{{ link.label }}</span>
+              </a>
+            </li>
           {% endif %}
         {% endfor %}
       {% endif %}
