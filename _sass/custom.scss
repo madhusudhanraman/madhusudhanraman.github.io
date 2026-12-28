@@ -485,6 +485,10 @@ mjx-mtable.youngtab-tableau > mjx-mtr > mjx-mtd.youngtab-cell {
   color: inherit;
 }
 
+a.book-card:any-link {
+  color: $link-color;
+}
+
 .book-card img {
   display: block;
   width: 100%;
