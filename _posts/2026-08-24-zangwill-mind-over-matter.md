@@ -8,7 +8,7 @@ categories:
   - Books
 date: 2026-08-24
 excerpt: >
-  ...
+  The plain man has never quite succeeded in seeing in the quarrels of philosophers the symptom of a free and healthy speculative activity.
 ---
 
 Some years ago, I found myself tasked with writing [an

@@ -25,8 +25,7 @@ Some films I've watched recently.
 
 ## All Notes
 
-{% assign notes = site.posts | where_exp: "post", "post.gallery_only != true" %}
-{% assign notes_by_month = notes | group_by_exp: "post", "post.date | date: '%Y-%m'" %}
+{% assign notes_by_month = site.posts | group_by_exp: "post", "post.date | date: '%Y-%m'" %}
 
 <div class="notes-month-tabs" role="tablist" aria-label="Notes by month">
 
@@ -67,9 +66,11 @@ Some films I've watched recently.
           <article class="notes-card">
 
             <h3 class="notes-card__title">
-              <a href="{{ post.url | relative_url }}">
+              {% if post.gallery_only %}
                 {{ post.title }}
-              </a>
+              {% else %}
+                <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+              {% endif %}
             </h3>
 
             {% if post.excerpt %}

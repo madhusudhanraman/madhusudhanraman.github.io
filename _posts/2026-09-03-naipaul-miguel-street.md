@@ -8,7 +8,8 @@ categories:
   - Books
 date: 2026-09-03
 last_modified_at: 2026-10-17
-excerpt: ...
+excerpt: >
+  In Elias’s mouth litritcher was the most beautiful word I heard. It sounded like something to eat, something rich like chocolate.
 ---
 …
 
