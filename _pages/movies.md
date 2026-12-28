@@ -14,7 +14,11 @@ author_profile: true
 %}
 
 {% for post in movie_posts %}
-  <a class="movie-card" href="{{ post.url | relative_url }}">
+  {% if post.gallery_only %}
+    <div class="movie-card">
+  {% else %}
+    <a class="movie-card" href="{{ post.url | relative_url }}">
+  {% endif %}
     <img
       src="{{ post.poster }}"
       alt="{{ post.title }}"
@@ -25,7 +29,11 @@ author_profile: true
     {% if post.director %}
       <div class="movie-director">{{ post.director }}</div>
     {% endif %}
-  </a>
+  {% if post.gallery_only %}
+    </div>
+  {% else %}
+    </a>
+  {% endif %}
 {% endfor %}
 
 </div>

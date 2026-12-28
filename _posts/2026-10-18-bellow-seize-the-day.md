@@ -9,5 +9,6 @@ categories:
 date: 2026-10-18
 last_modified_at: 2026-10-18
 excerpt: ...
+gallery_only: true
 ---
 …

@@ -384,7 +384,7 @@ blockquote {
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
-.movie-card:hover img {
+a.movie-card:hover img {
   transform: translateY(-3px);
   box-shadow: 0 5px 14px rgba(0, 0, 0, 0.2);
 }
@@ -493,7 +493,7 @@ mjx-mtable.youngtab-tableau > mjx-mtr > mjx-mtd.youngtab-cell {
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
-.book-card:hover img {
+a.book-card:hover img {
   transform: translateY(-3px);
   box-shadow: 0 5px 14px rgba(0, 0, 0, 0.2);
 }

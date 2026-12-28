@@ -8,5 +8,6 @@ categories:
   - Books
 date: 2026-10-05
 excerpt: ...
+gallery_only: true
 ---
 …

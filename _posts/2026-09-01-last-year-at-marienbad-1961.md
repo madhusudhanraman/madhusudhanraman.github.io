@@ -12,5 +12,6 @@ cast:
   - Delphine Seyrig
   - Sacha Pitoëff
 excerpt: Directed by Alain Resnais.
+gallery_only: true
 ---
 …
